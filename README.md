@@ -136,20 +136,11 @@ The baseline analysis uses the following settings:
 
 ## Data Availability
 
-The respondent-level dataset is not included in this public-facing repository unless its release has been specifically authorised.
+The respondent-level dataset is not included in this public-facing repository.
 
 The raw data supporting the findings of this study are available from the corresponding author upon reasonable request, subject to approval from the funding agency.
 
 ## Code Availability
 
-The master R analysis script and associated computational outputs are provided in this repository, subject to the repository's access settings and applicable institutional requirements.
+The master R analysis script and associated computational outputs are provided in this repository.
 
-## Citation
-
-If you use or refer to the methods or computational materials in this repository, please cite the associated research article:
-
-**[Insert the final published article citation here, once available.]**
-
-## Contact
-
-For questions regarding the research methodology or computational implementation, please contact the corresponding author of the associated research article.
