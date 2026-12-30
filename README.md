@@ -44,21 +44,8 @@ CFI-Replication-Materials/
 │
 ├── CFI_Analysis.R
 │
-├── Data/
-│   └── Clean_KSRTC.csv
 │
-└── Output/
-    ├── Fuzzy calibration results
-    ├── Construct-level scores
-    ├── Domain-level scores
-    ├── Final CFI and benchmark indices
-    ├── Sensitivity analysis results
-    ├── Correlation and rank-change results
-    ├── Reclassification results
-    ├── Bottleneck analysis results
-    ├── Bootstrap confidence intervals
-    ├── Axiomatic validation results
-    └── Graphical outputs
+└── Output
 ```
 
 The actual repository contents may differ depending on the materials made available.
